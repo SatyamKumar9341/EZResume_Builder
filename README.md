@@ -174,7 +174,7 @@ EZResume addresses these challenges through an AI-powered platform that simplifi
 
 B.Tech – Computer Science and Engineering
 
-- **GitHub:** [Your GitHub Profile](https://github.com/SatyamKumar9341)
+- **GitHub:** [My GitHub Profile](https://github.com/SatyamKumar9341)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/satyam-kumar-3b0051325/)
 - **Email:** satyam867692@gmail.com
 ---
